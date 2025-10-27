@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+    cursor: pointer;
+}
+
+@font-face {
+    font-family: proDisplay-r;
+    src: url(./assets/fonts/sf-pro-display/SFPRODISPLAYREGULAR.OTF);
+}
+
+@font-face {
+    font-family: proDisplay-b;
+    src: url(./assets/fonts/sf-pro-display/SFPRODISPLAYBOLD.OTF);
+}
+
+@font-face {
+    font-family: proDisplay-m;
+    src: url(./assets/fonts/sf-pro-display/SFPRODISPLAYMEDIUM.OTF);
+}
+
+@font-face {
+    font-family: roboto-r;
+    src: url(./assets/fonts/roboto/Roboto_Condensed-Regular.ttf);
+}
+
+@font-face {
+    font-family: roboto-b;
+    src: url(./assets/fonts/roboto/Roboto_Condensed-Bold.ttf);
+}
+
+@font-face {
+    font-family: roboto-m;
+    src: url(./assets/fonts/roboto/Roboto_Condensed-Medium.ttf);
+}
+
+.container {
+    max-width: 1920px;
+    width: 100%;
+    margin: 0 auto;
+}

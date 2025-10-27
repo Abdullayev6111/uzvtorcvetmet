@@ -1,0 +1,132 @@
+.footer {
+    width: 100%;
+    height: 497px;
+    margin-top: -111px;
+    padding: 171px 140px 0 140px;
+    background: linear-gradient(to top, #132440, #132440cc),
+        url(../../assets/images/footer-bg.png) center/cover no-repeat;
+    display: flex;
+    flex-direction: column;
+}
+
+.footerContent {
+    width: 100%;
+    border-top: 1px solid #dde0e444;
+    border-bottom: 1px solid #dde0e444;
+    padding-top: 40px;
+    padding-bottom: 33px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.fcRight {
+    width: 398px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.fcRight img {
+    width: 100%;
+    height: 171px;
+    border-radius: 10px;
+}
+
+.fcRight p {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: #ffffff;
+    opacity: 80%;
+}
+
+.footerBottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0px;
+}
+
+.footerBottom h3 {
+    font-family: proDisplay-r;
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 140%;
+    opacity: 60%;
+    color: white;
+}
+
+.footerBottom h4 {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 140%;
+    color: white;
+}
+
+.footerBottom h4 span {
+    font-weight: 300;
+    opacity: 60%;
+}
+
+.fcCenter {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fcCenter h4 {
+    font-family: proDiplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: white;
+    opacity: 80%;
+}
+
+.fcCenter h1 {
+    font-family: proDiplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    margin-top: 8px;
+    color: white;
+}
+
+.fcCenter i {
+    color: #fcf2a1;
+    margin-right: 6px;
+}
+
+.brands {
+    display: flex;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.brands a i {
+    color: #fcf2a1;
+}
+
+.brands a {
+    width: 24px;
+    height: 24px;
+}
+
+.fcLeft {
+    width: 328px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.fcLeft p {
+    font-family: proDiplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: white;
+    opacity: 80%;
+    letter-spacing: 0.3px;
+}

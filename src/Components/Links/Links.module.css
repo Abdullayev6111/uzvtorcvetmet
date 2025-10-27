@@ -1,0 +1,70 @@
+.links {
+    width: 100%;
+    background-color: #e7eaf0;
+    padding: 0 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.linksContent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.linksCard {
+    width: 260px;
+    height: 221px;
+    border-radius: 12px;
+    background-color: white;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+.linksCard:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 10px #011024;
+}
+
+.linksCard img {
+    width: 60px;
+    height: 60px;
+    background-color: transparent;
+}
+
+.linksCard h4 {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 120%;
+    color: #011024;
+    border-bottom: 1px solid #dde0e4;
+    padding-bottom: 16px;
+    /* padding-right: 16px; */
+}
+
+.linksCard p {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #c8321e;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.linksCard p a {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 150%;
+    color: #c8321e;
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    text-decoration: none;
+}

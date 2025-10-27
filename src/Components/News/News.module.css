@@ -1,0 +1,163 @@
+.news {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    background-color: #f3f4f6;
+}
+
+.newsTop {
+    width: 100%;
+    height: 66px;
+    display: flex;
+    padding: 0 140px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #faeab1;
+}
+
+.ntButtons {
+    display: flex;
+    gap: 12px;
+}
+.ntButtons button {
+    width: 42px;
+    height: 42px;
+    border-radius: 8px;
+    border: none;
+    background-color: white;
+}
+
+.newspaper {
+    width: 38px;
+    height: 38px;
+    border-radius: 6px;
+    background-color: #ddb205;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: white;
+}
+
+.ntText {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.ntText h3 {
+    font-family: proDisplay-m;
+    font-weight: 600;
+    font-size: 22px;
+    line-height: 130%;
+    color: #081e3a;
+}
+
+.ntText p {
+    width: 116px;
+    height: 33px;
+    border-radius: 8px;
+    padding: 5px 12px;
+    gap: 10px;
+    text-align: center;
+    background-color: white;
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+    color: #081e3a;
+}
+
+.ntText h2 {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 130%;
+    color: #081e3a;
+}
+
+.newsContent {
+    padding: 0 140px;
+}
+
+.ncTop h1 {
+    font-family: proDisplay-m;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 130%;
+    color: #081e3a;
+    margin-bottom: 16px;
+}
+.card {
+    display: flex;
+    justify-content: space-between;
+}
+
+.NewsCard {
+    width: 315px;
+    height: 370px;
+    border-radius: 12px;
+    background-color: white;
+    transition: transform 0.3s ease;
+}
+
+.NewsCard:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 10px #081e3a;
+}
+
+.NewsCard img {
+    width: 100%;
+    height: 58%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+}
+
+.nCardText h1 {
+    font-family: proDisplay-m;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 130%;
+    color: #011024;
+    padding: 12px 10px;
+    border-bottom: 1px solid #dde0e4;
+}
+
+.ncTop {
+    width: 100%;
+    display: flex;
+    padding-bottom: 30px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.ncTop button {
+    width: 125px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #cd2315;
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.nCardBottom {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 10px 16px;
+    color: #c8321e;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+.nCardBottom i {
+    color: #e28c81;
+}

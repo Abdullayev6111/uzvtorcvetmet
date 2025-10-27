@@ -1,0 +1,90 @@
+.publication {
+    width: 100%;
+    padding: 0 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    background-color: #f3f4f6;
+}
+
+.publicationTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.publicationTop h2 {
+    font-family: proDisplay-m;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 130%;
+    color: #081e3a;
+}
+
+.publicationTop button {
+    width: 155px;
+    height: 23px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #cd2315;
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+    border: none;
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.publicationCard {
+    width: 398px;
+    height: 132px;
+    border-radius: 12px;
+    background-color: white;
+    display: flex;
+    padding: 16px;
+    gap: 12px;
+    transition: transform 0.3s ease;
+}
+
+.card {
+    display: flex;
+    justify-content: space-between;
+}
+
+.cardContent h1 {
+    font-family: proDisplay-m;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 130%;
+    color: #011024;
+}
+
+.cardBottom {
+    display: flex;
+    padding-top: 20px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.cardBottom h6 {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    color: #c8321e;
+}
+
+.cardBottom p {
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 130%;
+    color: #7c848e;
+}
+
+.publicationCard:hover {
+    transform: scale(1.04);
+    box-shadow: 0 0 10px #081e3a;
+}

@@ -1,0 +1,112 @@
+.gallery {
+    width: 100%;
+    padding: 0 140px 100px 140px;
+    background-color: #e7eaf0;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.galleryTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.buttons button {
+    width: 56px;
+    height: 23px;
+    border: none;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #cd2315;
+    background-color: transparent;
+    font-family: proDisplay-r;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 130%;
+}
+
+.buttons button:last-child {
+    margin-top: 7px;
+}
+
+.galleryTop h1 {
+    font-family: proDisplay-m;
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 130%;
+    color: #081e3a;
+    margin-right: 112px;
+}
+
+.galleryContent {
+    display: flex;
+    justify-content: space-between;
+}
+
+.galleryCard {
+    width: 398px;
+    height: 250px;
+    border-radius: 12px;
+    position: relative;
+    transition: transform 0.3s ease;
+}
+
+.galleryCard:hover {
+    transform: scale(1.04);
+}
+
+.mainImg {
+    width: 100%;
+    height: 100%;
+    border-radius: 12px;
+}
+
+.shadow {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-bottom-left-radius: 12px;
+    border-bottom-right-radius: 12px;
+}
+
+.galleryCard h4 {
+    position: absolute;
+    bottom: 17px;
+    left: 16px;
+    color: white;
+    font-family: proDisplay-m;
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 130%;
+    padding-right: 16px;
+}
+
+.logos {
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #c8321e;
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    color: white;
+}
+
+.logos img {
+    width: 25px;
+    height: 25px;
+}
